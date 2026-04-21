@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Excel temporary files
+~$*.xlsx
+.~lock.*#
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Generated models (users will create their own)
+/test_outputs/
+/*.xlsx.bak
